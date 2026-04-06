@@ -1,0 +1,11 @@
+{
+  "hero": {
+    "title": "Beta Software Program",
+    "subtitle": "IronPDF for C++",
+    "description": "Building on the success of IronPDF for .NET"
+  },
+  "signup": {
+    "title": "Be one of the first",
+    "description": "Sign up NOW to get early access!"
+  }
+}
